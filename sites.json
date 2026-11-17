@@ -1,5 +1,18 @@
 [
   {
+    "slug": "test-shop",
+    "name": "Test Shop",
+    "type": "cafe",
+    "area": "",
+    "phone": "+917488484114",
+    "url": "https://misbahraza288-tech.github.io/misbah-sites/test-shop/",
+    "created": "2026-11-17T02:49:09.504Z",
+    "updated": "2026-11-17T02:49:09.504Z",
+    "sample": true,
+    "items": 14,
+    "ai": true
+  },
+  {
     "slug": "premium-demo",
     "name": "Premium Demo Cafe",
     "type": "cafe",
